@@ -73,6 +73,6 @@ It helps both admins and customers manage accounts, perform transactions, and ke
 ---
 
 ## 🛠 Tech Used
-- 💻 Java (Console App)  
+- 💻 Java (Console App)     
 - 🗄️ MySQL Database  
 - 🔗 JDBC Connector  
